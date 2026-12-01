@@ -12,8 +12,7 @@ Direct all new feature requests and patches to the
 [the upstream OpenROAD repo](https://github.com/the-openroad-project/openroad).
 
 For any bugfixes specific to this fork (and/or backport requests), please file
-them under the LibreLane repo
-[the LibreLane repo](https://github.com/librelane/librelane).
+them under [the LibreLane repo](https://github.com/librelane/librelane).
 
 ## Where is the code?
 
