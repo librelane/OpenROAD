@@ -211,6 +211,13 @@ single_version_override(
 # from @rules_cc.
 bazel_dep(name = "spdlog", version = "1.17.0")
 bazel_dep(name = "sv-lang", version = "10.0.1-20260316-f04e8156")
+archive_override(
+    module_name = "sv-lang",
+    url = "https://github.com/MikePopoloski/slang/archive/f04e81565793c768b747a8fd058f3e7aeceee1b5.tar.gz",
+    integrity = "sha256-Pj8AVITB12EZCg7lD3wYZpuHgcexydYPQsOUh77CWqg=",
+    patches = ["//bazel/slang-compat:overlay.patch"],
+    patch_strip = 1,
+)
 bazel_dep(name = "tcl_lang", version = "9.0.2.bcr.2")
 bazel_dep(name = "tcmalloc", version = "0.0.0-20250927-12f2552")
 bazel_dep(name = "yaml-cpp", version = "0.9.0")
